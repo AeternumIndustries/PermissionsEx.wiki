@@ -10,4 +10,9 @@
     <td nowrap>True</td>
     <td>True</td>
 </tr>
+<tr>
+    <td>Per World Permissions</td>
+    <td nowrap>True</td>
+    <td>True</td>
+</tr>
 </table>
