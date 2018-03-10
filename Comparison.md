@@ -297,7 +297,7 @@
 <tr>
     <td>Action Logging</td>
     <td>❌</td>
-    <td>Unsure</td>
+    <td>Maybe</td>
     <td>✅</td>
 </tr>
 <tr>
