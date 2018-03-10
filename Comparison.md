@@ -1,7 +1,7 @@
 <h3><a name="comparisons">Comparison<a href="#index">(top)</a></a></h3>
 <table width="100%">
 <tr>
-    <th width="40%">Feature</td>
+    <th width="25%">Feature</td>
     <th nowrap>PermissionsEx</td>
     <th>LuckPerms</td>
 </tr>
