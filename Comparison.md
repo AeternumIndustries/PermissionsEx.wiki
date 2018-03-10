@@ -199,4 +199,130 @@
     <th>PEX v2.00</td>
     <th>LuckPerms</td>
 </tr>
+<tr>
+    <td>Automatic Migration From Existing PLugins</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>UUID Support (namechanges)</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>BungeeCord Support</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Bungeecord Per-Server Permissions</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Developer API</td>
+    <td>❌</td>
+    <td>Possibility</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Vault Chat & Permissions Integrations</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Placeholder Support</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>WorldGuard Region Support</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Support for Custom Permissions Context</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <th width="60%">Ease of Use</td>
+    <th>PEX v1.26</td>
+    <th>PEX v2.00</td>
+    <th>LuckPerms</td>
+</tr>
+<tr>
+    <td>Locale Edit Messages (Pex does not need this)</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Visualize Perm Structure (Pex has in game lookup, and the 2.0 Web Panel will be visulization)</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Command Interface (Pex does not need this)</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Tab Completion</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Conditional Default Assignments</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Action Logging</td>
+    <td>❌</td>
+    <td>Unsure</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Verbose Perm CHeck Monitoring</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Import Export Permissions Backups</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <th width="60%">Other</td>
+    <th>PEX v1.26</td>
+    <th>PEX v2.00</td>
+    <th>LuckPerms</td>
+</tr>
+<tr>
+    <td>Free/td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Open Source</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
 </table>
