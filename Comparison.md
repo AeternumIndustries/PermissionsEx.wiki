@@ -1,4 +1,4 @@
-<h3><a name="comparisons">Comparison<a href="#index">(top)</a></a></h3>
+<h3><a name="comparisons">Comparison<a href="#index"></a></h3>
 <table width="100%">
 <tr>
     <th width="35%">Feature</td>
