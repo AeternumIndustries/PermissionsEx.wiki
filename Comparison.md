@@ -319,7 +319,7 @@
     <th>LuckPerms</td>
 </tr>
 <tr>
-    <td>Free/td>
+    <td>Free</td>
     <td>✅</td>
     <td>✅</td>
     <td>✅</td>
