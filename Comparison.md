@@ -88,7 +88,7 @@
     <td>Multi Layer Prefixes</td>
     <td>❌</td>
     <td>✅</td>
-    <td>❌</td>
+    <td>✅</td>
 </tr>
 <tr>
     <td>Meta (option) Support</td>
