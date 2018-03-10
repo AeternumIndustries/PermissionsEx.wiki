@@ -1,4 +1,3 @@
-❌✅
 **Features**
 <table width="100%">
 <tr>
@@ -112,7 +111,7 @@
 <tr>
     <td>Fast Async Preprocessing</td>
     <td>❌</td>
-    <td>✅</td>
+    <td>Maybe</td>
     <td>✅</td>
 </tr>
 <tr>
@@ -182,6 +181,12 @@
     <td>✅</td>
 </tr>
 <tr>
+    <td>- Redis</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>❌</td>
+</tr>
+<tr>
     <td>Split Storage</td>
     <td>❌</td>
     <td>✅</td>
@@ -200,7 +205,7 @@
     <th>LuckPerms</td>
 </tr>
 <tr>
-    <td>Automatic Migration From Existing PLugins</td>
+    <td>Automatic Migration From Existing Plugins</td>
     <td>❌</td>
     <td>❌</td>
     <td>✅</td>
@@ -226,7 +231,7 @@
 <tr>
     <td>Developer API</td>
     <td>❌</td>
-    <td>Possibility</td>
+    <td>Maybe</td>
     <td>✅</td>
 </tr>
 <tr>
@@ -296,7 +301,7 @@
     <td>✅</td>
 </tr>
 <tr>
-    <td>Verbose Perm CHeck Monitoring</td>
+    <td>Verbose Perm Check Monitoring</td>
     <td>✅</td>
     <td>✅</td>
     <td>✅</td>
