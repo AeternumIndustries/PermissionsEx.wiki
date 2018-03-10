@@ -184,7 +184,7 @@
     <td>- Redis</td>
     <td>❌</td>
     <td>✅</td>
-    <td>❌</td>
+    <td>✅</td>
 </tr>
 <tr>
     <td>Split Storage (Someone will have to explain to me why this is relevant)</td>
