@@ -145,4 +145,58 @@
     <th>PEX v2.00</td>
     <th>LuckPerms</td>
 </tr>
+<tr>
+    <td>Variety of Storage Options</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>- YAML</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>- JSON</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>- MySQL</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>- SQLite / H2</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>- MongoDB</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Split Storage</td>
+    <td>❌</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <td>Convert Between Storage Options</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
+</tr>
+<tr>
+    <th width="60%">Compatibility</td>
+    <th>PEX v1.26</td>
+    <th>PEX v2.00</td>
+    <th>LuckPerms</td>
+</tr>
 </table>
