@@ -187,9 +187,9 @@
     <td>❌</td>
 </tr>
 <tr>
-    <td>Split Storage</td>
+    <td>Split Storage (Someone will have to explain to me why this is relevant)</td>
     <td>❌</td>
-    <td>✅</td>
+    <td>Maybe</td>
     <td>✅</td>
 </tr>
 <tr>
