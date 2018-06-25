@@ -24,7 +24,6 @@ SQL backend configuration nodes are inside the ```permissions.backend.sql``` nod
 SQL Backend configuration example using MySQL:
 
 ```yaml
-permissions:
     backend: sql
     backends:
         sql:
@@ -40,7 +39,6 @@ PEX will automatically create the database tables and initial groups and permiss
 
 Additionally one can change the default table names with `alias`. Example:
 ```yaml
-permissions:
     backends:
         sql:
             uri: mysql://192.168.5.4/demo
@@ -58,7 +56,6 @@ SQLite configuration is almost the same as the SQL section, with a few differenc
 You need to set <code>permissions.backends.sql.driver</code> to <code>sqlite</code> and <code>permissions.backends.sql.uri</code> to something like <code>sqlite:databasename</code>.
 
 ```yaml
-permissions:
     basedir: plugins/PermissionsEx
     backend: sql
     backends:
